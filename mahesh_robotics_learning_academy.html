@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAHESH Robotics Learning Academy</title>
+<style>
+:root{--navy:#101a3a;--blue:#4169f5;--cyan:#21c6d7;--ink:#18213d;--muted:#66708a;--bg:#f5f7ff;--white:#fff;--line:#e5e9f5;--green:#0c9b70}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg)}header{background:rgba(255,255,255,.94);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;letter-spacing:-.5px}.logo{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:white;font-size:22px}.navlinks{display:flex;gap:20px;align-items:center}.navlinks a{color:#4d5875;text-decoration:none;font-weight:650;font-size:14px}.navlinks a:hover{color:var(--blue)}.btn{border:0;border-radius:12px;padding:12px 17px;background:var(--blue);color:#fff;font-weight:800;cursor:pointer;box-shadow:0 7px 18px #4169f52b;transition:transform .15s ease,filter .15s ease;text-decoration:none;display:inline-block}.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn.secondary{background:#edf1ff;color:var(--blue);box-shadow:none}.wrap{max-width:1160px;margin:auto;padding:0 22px}.hero{padding:70px 0 55px;background:radial-gradient(circle at 85% 15%,#d9faff 0,transparent 27%),radial-gradient(circle at 15% 15%,#e5eaff 0,transparent 30%),linear-gradient(135deg,#fff,#f4f7ff)}.heroGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#e9fff7;color:#087d5b;padding:8px 12px;border-radius:99px;font-weight:800;font-size:12px}.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.04;letter-spacing:-2.5px;margin:18px 0}.gradient{background:linear-gradient(90deg,var(--blue),#0baec0);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:18px;line-height:1.65;color:var(--muted);max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.visual{min-height:330px;border-radius:30px;background:linear-gradient(145deg,#18244d,#334d9e 65%,#16b6c5);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 25px 60px #263c8b30}.orbit{width:225px;height:225px;border:1px solid #ffffff55;border-radius:50%;display:grid;place-items:center;position:relative}.robot{font-size:115px;filter:drop-shadow(0 14px 12px #0005)}.float{position:absolute;background:#fff;color:#24345c;border-radius:15px;padding:11px 14px;font-weight:800;box-shadow:0 12px 30px #101a3a35;font-size:13px}.f1{top:35px;left:22px}.f2{bottom:35px;right:20px}.f3{top:45px;right:22px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:35px;max-width:540px}.stat{background:white;border:1px solid var(--line);padding:15px;border-radius:16px}.stat strong{display:block;font-size:22px}.stat span{font-size:12px;color:var(--muted)}section{padding:62px 0}.sectionHead{text-align:center;max-width:690px;margin:0 auto 32px}.sectionHead h2{font-size:clamp(28px,4vw,40px);letter-spacing:-1.2px;margin:0 0 10px}.sectionHead p{color:var(--muted);line-height:1.6;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:21px;padding:23px;box-shadow:0 8px 28px #1d2b5b08}.plan{position:relative}.plan .price{font-size:35px;font-weight:950;margin:15px 0 4px}.free{display:inline-block;color:#07815e;background:#e5fff5;padding:6px 10px;border-radius:99px;font-weight:900;font-size:12px}.card h3{margin:12px 0 7px;font-size:21px}.card p,.card li{color:var(--muted);line-height:1.6}.card ul{padding-left:19px;min-height:90px}.plan .btn{width:100%;margin-top:10px}.featured{border:2px solid var(--blue);box-shadow:0 15px 40px #4169f51c}.tag{position:absolute;right:16px;top:16px;background:#edf1ff;color:var(--blue);padding:6px 9px;border-radius:99px;font-size:11px;font-weight:900}.features{background:#fff}.featureIcon{font-size:27px;background:#eff3ff;width:52px;height:52px;border-radius:16px;display:grid;place-items:center}.teachers .card{text-align:center}.teacherFace{font-size:50px;width:85px;height:85px;margin:0 auto 10px;border-radius:26px;background:linear-gradient(135deg,#e8efff,#e4fbff);display:grid;place-items:center}.classroom{background:linear-gradient(135deg,#111b3b,#263e7c);color:#fff}.classroom .sectionHead p{color:#c6d0ed}.classPanel{max-width:850px;margin:auto;background:#fff;color:var(--ink);padding:24px;border-radius:22px}.classPanel label{font-weight:750;font-size:13px;display:block;margin:12px 0 6px}.classPanel select,.classPanel input,.classPanel textarea{width:100%;padding:12px;border:1px solid #dce2f0;border-radius:10px;font:inherit;background:#fff}.classPanel textarea{min-height:85px;resize:vertical}.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.output{background:#f1f5ff;border-radius:14px;padding:16px;margin-top:15px;line-height:1.6;min-height:60px}.output strong{color:var(--blue)}.quizQ{padding:15px;border:1px solid var(--line);border-radius:14px;margin:12px 0}.quizQ label{display:flex;gap:8px;align-items:center;font-weight:500;margin:9px 0}.quizQ input{width:auto}.notice{font-size:12px;color:var(--muted);line-height:1.5;margin-top:12px}.success{color:#087d5b;font-weight:800}.footer{background:#101a3a;color:#dbe4ff;padding:30px 0}.footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.videoLibrary{background:linear-gradient(180deg,#f4f7ff,#fff)}.videoGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.videoCard{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px #1d2b5b0a}.videoFrame{aspect-ratio:16/9;background:#101a3a}.videoFrame iframe{width:100%;height:100%;border:0}.videoInfo{padding:18px}.videoInfo h3{margin:9px 0 7px;font-size:19px}.videoInfo p,.videoMore p{color:var(--muted);line-height:1.6;margin:0}.videoTag{display:inline-block;background:#eaf0ff;color:var(--blue);font-size:10px;font-weight:900;letter-spacing:.6px;border-radius:99px;padding:6px 9px}.videoMore{margin:24px auto 0;max-width:760px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}.videoMore h3{margin:0 0 8px}.videoMore .btn{display:inline-block;text-decoration:none;margin:16px 0 10px}.videoMore .notice{font-size:12px}.hidden{display:none!important}
+
+/* Quick prompt helper chips & teacher media cards */
+.promptChips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chipBtn{border:1px solid #d5dffb;background:#f4f7ff;color:#2c49b8;border-radius:99px;padding:7px 13px;font-size:12.5px;font-weight:700;cursor:pointer;transition:all .15s ease}
+.chipBtn:hover{background:#e4ecff;border-color:var(--blue);transform:translateY(-1px)}
+.teacherMediaCard{margin-top:14px;background:#fff;border:1px solid #d9e2fa;border-radius:16px;padding:14px;box-shadow:0 8px 22px #101a3a0d}
+.teacherMediaHeader{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.mediaBadge{display:inline-flex;align-items:center;gap:6px;background:#e9f8ff;color:#0b7f96;font-size:11px;font-weight:900;padding:5px 10px;border-radius:99px;letter-spacing:.4px}
+.teacherSvgBox{width:100%;background:linear-gradient(180deg,#f9fbff,#eef4ff);border:1px solid #e1e8fa;border-radius:12px;padding:10px;display:grid;place-items:center}
+.teacherSvgBox svg{width:100%;max-width:560px;height:auto;display:block}
+.teacherVideoBox{position:relative;width:100%;aspect-ratio:16/9;background:#101a3a;border-radius:12px;overflow:hidden}
+.teacherVideoBox iframe{width:100%;height:100%;border:0}
+.mediaCaption{font-size:12.5px;color:var(--muted);margin-top:9px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+/* Rate Us & Comment Section */
+.feedbackSection{background:linear-gradient(180deg,#fff,#eef3ff);border-top:1px solid var(--line)}
+.feedbackGrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;align-items:start}
+.rateCard,.commentCard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 10px 30px #1d2b5b0a}
+.rateCard h3,.commentCard h3{margin:0 0 8px;font-size:21px}
+.rateSummary{display:flex;align-items:center;gap:14px;background:#f4f7ff;border:1px solid #dfe7fd;border-radius:16px;padding:14px 16px;margin:16px 0}
+.avgScore{font-size:34px;font-weight:950;color:var(--navy);line-height:1}
+.starRow{display:flex;gap:6px;margin:14px 0 8px}
+.starBtn{background:#f5f7ff;border:1px solid #dce3f7;border-radius:12px;width:46px;height:46px;font-size:24px;cursor:pointer;display:grid;place-items:center;color:#c3cde6;transition:all .15s ease}
+.starBtn.active,.starBtn:hover{background:#fff9e6;border-color:#f5b700;color:#f5b700;transform:scale(1.06)}
+.ratingLabel{font-size:13px;font-weight:800;color:var(--blue);min-height:20px;margin-bottom:12px}
+.commentCard label{font-weight:750;font-size:13px;display:block;margin:12px 0 6px}
+.commentCard input,.commentCard select,.commentCard textarea{width:100%;padding:12px;border:1px solid #dce2f0;border-radius:10px;font:inherit;background:#fff}
+.commentCard textarea{min-height:92px;resize:vertical}
+.commentList{margin-top:20px;display:flex;flex-direction:column;gap:12px;max-height:420px;overflow-y:auto;padding-right:4px}
+.commentItem{background:#f8faff;border:1px solid #e2e8f8;border-radius:15px;padding:14px 16px}
+.commentTop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.commentAuthor{font-weight:800;color:var(--navy);font-size:14px}
+.commentClass{font-size:11px;font-weight:800;background:#e8efff;color:var(--blue);padding:3px 8px;border-radius:99px;margin-left:6px}
+.commentStars{color:#f5b700;font-size:13px;letter-spacing:1px}
+.commentText{margin:0;color:#394463;font-size:14px;line-height:1.55}
+.commentDate{font-size:11px;color:var(--muted);margin-top:6px}
+
+@media(max-width:800px){
+  .heroGrid{grid-template-columns:1fr}
+  .visual{min-height:280px}
+  .cards{grid-template-columns:1fr}
+  .videoGrid{grid-template-columns:1fr}
+  .feedbackGrid{grid-template-columns:1fr}
+  .navlinks{display:none}
+  .row2{grid-template-columns:1fr}
+  .hero{padding-top:48px}
+  .stats{max-width:none}
+}
+</style></head>
+<body>
+<header><div class="nav"><div class="brand"><div class="logo">✦</div>MAHESH</div><nav class="navlinks"><a href="#courses">Courses</a><a href="#teachers">AI Teachers</a><a href="#classroom">Classroom</a><a href="#videos">Watch videos</a><a href="#quiz">Quiz</a><a href="#feedback">Rate Us</a></nav><a class="btn" href="#courses">Start learning</a></div></header>
+<main>
+<div class="hero"><div class="wrap heroGrid"><div><span class="eyebrow">✦ FREE ROBOTICS LEARNING · CLASSES 1–10</span><h1>Dream it.<br><span class="gradient">Build a robot.</span></h1><p>Explore robotics, coding and creative technology with friendly AI-style teacher guides. Learn step by step, try activities and test what you know.</p><div class="actions"><a class="btn" href="#courses">Explore free courses</a><a class="btn secondary" href="#classroom">Try a lesson →</a></div><div class="stats"><div class="stat"><strong>1–10</strong><span>School classes</span></div><div class="stat"><strong>150</strong><span>Free course classes</span></div><div class="stat"><strong>₹0</strong><span>Course fee</span></div></div></div><div class="visual"><span class="float f1">🤖 Learn robotics</span><span class="float f2">💡 Create & explore</span><span class="float f3">🎓 Classes 1–10</span><div class="orbit"><div class="robot">🤖</div></div></div></div></div>
+
+<section id="courses"><div class="wrap"><div class="sectionHead"><h2>Choose your learning path</h2><p>Every course is free. Start with a demo, then continue through the levels at your own pace.</p></div><div class="cards"><article class="card plan"><span class="free">100% FREE</span><h3>Demo Course</h3><div class="price">₹0</div><p>Try a sample robotics lesson and discover how things work.</p><ul><li>Beginner-friendly introduction</li><li>Meet your teacher guides</li><li>Try a mini activity</li></ul><button class="btn" onclick="startCourse('Demo Course')">Start free demo</button></article><article class="card plan featured"><span class="tag">POPULAR</span><span class="free">100% FREE</span><h3>Level 1</h3><div class="price">₹0</div><p><b>50 classes</b> to build your foundations in robotics.</p><ul><li>Robotics basics and components</li><li>Logic, sensors and simple circuits</li><li>Practice activities and quizzes</li></ul><button class="btn" onclick="startCourse('Level 1 – 50 Classes')">Join Level 1</button></article><article class="card plan"><span class="free">100% FREE</span><h3>Level 2</h3><div class="price">₹0</div><p><b>100 classes</b> to explore more advanced projects.</p><ul><li>Build on your Level 1 skills</li><li>Explore coding and automation</li><li>Design bigger projects</li></ul><button class="btn" onclick="startCourse('Level 2 – 100 Classes')">Join Level 2</button></article></div></div></section>
+
+<section class="features"><div class="wrap"><div class="sectionHead"><h2>Learning made exciting</h2><p>A friendly place to explore, practise and grow your STEM skills.</p></div><div class="cards"><div class="card"><div class="featureIcon">🧑‍🏫</div><h3>AI-style teacher guides</h3><p>Choose a guide, read a lesson aloud and ask for pictures, diagrams or videos anytime.</p></div><div class="card"><div class="featureIcon">🛠️</div><h3>Hands-on ideas</h3><p>Discover sensors, motors, circuits, coding logic and creative robot projects.</p></div><div class="card"><div class="featureIcon">🏆</div><h3>Quick knowledge checks</h3><p>Take a short quiz and see your score instantly as you practise.</p></div></div></div></section>
+
+<section id="teachers" class="teachers"><div class="wrap"><div class="sectionHead"><h2>Meet your teacher guides</h2><p>Select a guide in the classroom to get a lesson introduction, picture diagram, or video.</p></div><div class="cards"><div class="card"><div class="teacherFace">👩‍🔬</div><h3>Nova</h3><p>Robotics & experiments</p></div><div class="card"><div class="teacherFace">👨‍💻</div><h3>Byte</h3><p>Coding & logical thinking</p></div><div class="card"><div class="teacherFace">🧑‍🚀</div><h3>Orbit</h3><p>Engineering & innovation</p></div></div></div></section>
+
+<section id="classroom" class="classroom"><div class="wrap"><div class="sectionHead"><h2>Virtual learning room</h2><p>Choose your class and teacher, start a lesson, and ask questions — including requests for <b>pictures/diagrams</b> or <b>videos</b>!</p></div><div class="classPanel"><div class="output" id="courseStatus"><strong>Ready to learn!</strong> Choose a course above or select a lesson topic below.</div><div class="row2"><div><label for="studentClass">Your school class</label><select id="studentClass"><option value="1">Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option></select></div><div><label for="teacher">Choose a teacher guide</label><select id="teacher"><option>Nova – Robotics</option><option>Byte – Coding</option><option>Orbit – Engineering</option></select></div></div><label for="topic">Lesson topic</label><select id="topic"><option>What is a robot?</option><option>How do sensors work?</option><option>Motors and movement</option><option>Introduction to coding</option><option>Build a simple robot idea</option></select><div class="actions"><button class="btn" onclick="startLesson()">Start lesson</button><button class="btn secondary" onclick="speakLesson()">🔊 Read lesson aloud</button><button class="btn secondary" onclick="stopSpeech()">Stop audio</button></div><div class="output" id="lessonOutput">Your lesson will appear here. Choose a topic and press <b>Start lesson</b>.</div>
+
+<label for="question">Ask a question (try asking for a picture or a video!)</label>
+<input id="question" placeholder="Example: Show me a picture of a robot, or Show a video about sensors" onkeydown="if(event.key==='Enter')askQuestion()">
+<div class="promptChips">
+  <button type="button" class="chipBtn" onclick="quickAsk('Show me a picture of a robot')">🖼️ Show a robot picture</button>
+  <button type="button" class="chipBtn" onclick="quickAsk('Show sensor diagram')">📡 Show a sensor diagram</button>
+  <button type="button" class="chipBtn" onclick="quickAsk('Show a picture of a motor')">⚙️ Motor picture</button>
+  <button type="button" class="chipBtn" onclick="quickAsk('Show me a robotics video')">🎬 Show a robotics video</button>
+  <button type="button" class="chipBtn" onclick="quickAsk('Show a video on building a robot')">🤖 Robot build video</button>
+</div>
+<div class="actions"><button class="btn" onclick="askQuestion()">Ask teacher</button></div>
+<div class="output" id="answerOutput">Your teacher guide's answer, diagram, or video will appear here.</div></div></div></section>
+
+<section id="videos" class="videoLibrary"><div class="wrap">
+<div class="sectionHead"><h2>🎬 MAHESH Robotics Video Library</h2><p>Choose a lesson and watch it right here on MAHESH. You do not need to visit another learning website.</p></div>
+<div class="videoGrid">
+<article class="videoCard"><div class="videoFrame"><iframe src="https://www.youtube-nocookie.com/embed/EFl1nVUDT2g" title="How do robots work? Sense, think and act" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="videoInfo"><span class="videoTag">BEGINNER · ALL CLASSES</span><h3>1. How Do Robots Work?</h3><p>Learn how robots sense, think and act using sensors, controllers and motors.</p></div></article>
+<article class="videoCard"><div class="videoFrame"><iframe src="https://www.youtube-nocookie.com/embed/cgNnDT_JrX8" title="Build and program a robot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="videoInfo"><span class="videoTag">BUILDING · BEGINNER</span><h3>2. Build and Program a Robot</h3><p>Explore a beginner robot build and learn how motors and distance sensors help it move.</p></div></article>
+<article class="videoCard"><div class="videoFrame"><iframe src="https://www.youtube-nocookie.com/embed/jlQJ6xgF2_Y" title="Students build a humanoid robot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="videoInfo"><span class="videoTag">PROJECT · CLASSES 6–10</span><h3>3. Students Build a Humanoid Robot</h3><p>See how a robot can use servo motors and a controller to move.</p></div></article>
+</div>
+<div class="videoMore"><h3>Learn directly inside MAHESH</h3><p>More lessons can be added here as embedded videos or original MAHESH lessons. Students can stay on this page while they learn.</p><p class="notice">Videos play through an embedded video player. The video provider may show its own player controls or creator information. Only videos that allow embedding or that MAHESH has permission to use should be added.</p></div>
+</div></section>
+
+<section id="quiz"><div class="wrap"><div class="sectionHead"><h2>Robotics mini quiz</h2><p>Try these three questions and check your score.</p></div><div class="classPanel"><div class="quizQ"><b>1. What is a robot?</b><label><input type="radio" name="q1" value="a"> A machine that can perform tasks</label><label><input type="radio" name="q1" value="b"> A type of fruit</label></div><div class="quizQ"><b>2. Which part can help a robot detect light?</b><label><input type="radio" name="q2" value="a"> Speaker</label><label><input type="radio" name="q2" value="b"> Light sensor</label></div><div class="quizQ"><b>3. What can make a robot move?</b><label><input type="radio" name="q3" value="a"> Motor</label><label><input type="radio" name="q3" value="b"> Notebook</label></div><button class="btn" onclick="checkQuiz()">Check my answers</button><div class="output" id="quizResult">Your score will appear here.</div></div></div></section>
+
+<!-- Rate Us & Comment Section (Right above footer) -->
+<section id="feedback" class="feedbackSection">
+  <div class="wrap">
+    <div class="sectionHead">
+      <h2>⭐ Rate Us & Student Comments</h2>
+      <p>Enjoying your robotics journey at MAHESH? Rate your learning experience and share your thoughts with fellow young inventors!</p>
+    </div>
+    <div class="feedbackGrid">
+      <!-- Rate Us Card -->
+      <div class="rateCard">
+        <h3>Rate MAHESH Academy</h3>
+        <p style="color:var(--muted);margin:0;font-size:14px;">Tap a star below to tell us how much you like the lessons and AI teacher guides.</p>
+        <div class="rateSummary">
+          <div class="avgScore" id="avgRatingDisplay">4.9</div>
+          <div>
+            <div style="color:#f5b700;font-size:16px;letter-spacing:1px;">★★★★★</div>
+            <div style="font-size:12.5px;color:var(--muted);font-weight:600;" id="ratingCountDisplay">Based on 48 student ratings</div>
+          </div>
+        </div>
+        <label style="font-weight:750;font-size:13px;display:block;margin-bottom:4px;">Your Star Rating</label>
+        <div class="starRow" id="starSelector" role="radiogroup" aria-label="Rate MAHESH Academy from 1 to 5 stars">
+          <button type="button" class="starBtn active" data-val="1" aria-label="1 star">★</button>
+          <button type="button" class="starBtn active" data-val="2" aria-label="2 stars">★</button>
+          <button type="button" class="starBtn active" data-val="3" aria-label="3 stars">★</button>
+          <button type="button" class="starBtn active" data-val="4" aria-label="4 stars">★</button>
+          <button type="button" class="starBtn active" data-val="5" aria-label="5 stars">★</button>
+        </div>
+        <div class="ratingLabel" id="ratingLabel">5 / 5 — Super Awesome! 🚀</div>
+        <button type="button" class="btn" style="width:100%;" onclick="submitRating()">Submit Rating</button>
+        <div class="output" id="rateOutput" style="margin-top:14px;font-size:13.5px;">Select stars above and click <b>Submit Rating</b>.</div>
+      </div>
+
+      <!-- Comment Section Card -->
+      <div class="commentCard">
+        <h3>💬 Student Comment Wall</h3>
+        <p style="color:var(--muted);margin:0;font-size:14px;">Leave a comment about your favorite robot lesson, teacher guide, or project idea.</p>
+        <form id="commentForm" onsubmit="postComment(event)">
+          <div class="row2">
+            <div>
+              <label for="commentName">Your Name</label>
+              <input id="commentName" required maxlength="40" placeholder="e.g., Aarav Sharma">
+            </div>
+            <div>
+              <label for="commentClass">School Class (optional)</label>
+              <select id="commentClass">
+                <option value="Class 6">Class 6</option>
+                <option value="Class 1">Class 1</option>
+                <option value="Class 2">Class 2</option>
+                <option value="Class 3">Class 3</option>
+                <option value="Class 4">Class 4</option>
+                <option value="Class 5">Class 5</option>
+                <option value="Class 7">Class 7</option>
+                <option value="Class 8">Class 8</option>
+                <option value="Class 9">Class 9</option>
+                <option value="Class 10">Class 10</option>
+              </select>
+            </div>
+          </div>
+          <label for="commentText">Your Comment</label>
+          <textarea id="commentText" required maxlength="320" placeholder="Write what you learned or liked most..."></textarea>
+          <div class="actions" style="margin-top:12px;">
+            <button type="submit" class="btn">Post Comment</button>
+          </div>
+        </form>
+        <div id="commentStatus" class="notice" style="margin-top:8px;"></div>
+        <div class="commentList" id="commentList" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main><footer class="footer"><div class="wrap"><b>MAHESH Robotics Learning Academy</b><span>Learn • Build • Imagine • Innovate</span><span>All courses shown are FREE.</span></div></footer>
+
+<script>
+const lessons={
+'What is a robot?': 'A robot is a machine that can do tasks. Some robots follow instructions, and some use sensors to understand what is around them. Robots can help people explore, build, clean and learn.',
+'How do sensors work?':'A sensor helps a robot notice something around it. For example, a light sensor can detect brightness, and a distance sensor can help a robot notice an object nearby.',
+'Motors and movement':'A motor changes electrical energy into movement. Robots use motors to turn wheels, move arms and operate parts of a machine.',
+'Introduction to coding':'Coding means giving a computer or robot a set of instructions. Clear steps help a robot know what to do and when to do it.',
+'Build a simple robot idea':'Imagine a small robot that can move around a room. It could use wheels to move, a distance sensor to notice obstacles and code to decide when to turn.'};
+let currentLesson='';
+
+function startCourse(plan){
+  const isLevel2 = plan.includes('Level 2');
+  const firstTopic = isLevel2 ? 'Build a simple robot idea' : 'What is a robot?';
+  document.getElementById('topic').value = firstTopic;
+  document.getElementById('courseStatus').innerHTML = '<strong>'+escapeHtml(plan)+' started!</strong> Your first lesson is ready below. Choose a topic or ask your teacher a question.';
+  startLesson();
+  document.getElementById('classroom').scrollIntoView({behavior:'smooth'});
+}
+
+function startLesson(){
+  const topic=document.getElementById('topic').value;
+  const cls=document.getElementById('studentClass').value;
+  const teacher=document.getElementById('teacher').value;
+  currentLesson=`Hello, Class ${cls}! I'm ${teacher.split(' – ')[0]}. Today we are learning: ${topic}. ${lessons[topic]}`;
+  document.getElementById('lessonOutput').innerHTML='<strong>Lesson ready</strong><br>'+escapeHtml(currentLesson);
+}
+
+function speakLesson(){
+  if(!currentLesson)startLesson();
+  if(!('speechSynthesis'in window)){
+    document.getElementById('lessonOutput').innerHTML += '<br><small style="color:#b45309;">Audio speech is not supported in this browser.</small>';
+    return;
+  }
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(currentLesson);
+  u.lang='en-US';
+  u.rate=.92;
+  speechSynthesis.speak(u);
+}
+
+function stopSpeech(){
+  if('speechSynthesis'in window)speechSynthesis.cancel();
+}
+
+function quickAsk(promptText){
+  const input = document.getElementById('question');
+  input.value = promptText;
+  askQuestion();
+}
+
+/* Crisp SVG diagrams the teacher guide can show when asked for a picture/diagram */
+function getTeacherDiagram(q, topic){
+  const combined = (q + ' ' + topic).toLowerCase();
+  if(/sensor|distance|light|ultrasonic|obstacle/.test(combined)){
+    return {
+      title: 'Diagram: How a Distance Sensor Works',
+      caption: 'A sensor sends out waves or detects light, then sends signals to the robot’s brain.',
+      svg: `<svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Distance sensor diagram">
+        <rect width="560" height="220" rx="14" fill="#f7faff"/>
+        <!-- Robot Car -->
+        <rect x="36" y="68" width="135" height="84" rx="16" fill="#4169f5"/>
+        <circle cx="68" cy="156" r="18" fill="#101a3a"/><circle cx="68" cy="156" r="7" fill="#9fb6ff"/>
+        <circle cx="140" cy="156" r="18" fill="#101a3a"/><circle cx="140" cy="156" r="7" fill="#9fb6ff"/>
+        <rect x="155" y="88" width="24" height="44" rx="6" fill="#21c6d7"/>
+        <circle cx="167" cy="100" r="6" fill="#101a3a"/><circle cx="167" cy="120" r="6" fill="#101a3a"/>
+        <text x="103" y="114" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="13" font-weight="800">ROBOT</text>
+        <text x="167" y="60" text-anchor="middle" fill="#0b7f96" font-family="Inter,sans-serif" font-size="12" font-weight="800">Distance Sensor</text>
+        <!-- Waves -->
+        <path d="M195 95 Q215 110 195 125" stroke="#21c6d7" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M215 84 Q242 110 215 136" stroke="#21c6d7" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M235 73 Q270 110 235 147" stroke="#21c6d7" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <text x="295" y="96" text-anchor="middle" fill="#4169f5" font-family="Inter,sans-serif" font-size="12" font-weight="700">Signal bounces back!</text>
+        <line x1="255" y1="112" x2="385" y2="112" stroke="#4169f5" stroke-width="2.5" stroke-dasharray="6 5"/>
+        <!-- Obstacle -->
+        <rect x="405" y="55" width="95" height="110" rx="14" fill="#ffb703"/>
+        <text x="452" y="106" text-anchor="middle" fill="#101a3a" font-family="Inter,sans-serif" font-size="13" font-weight="800">OBSTACLE</text>
+        <text x="452" y="124" text-anchor="middle" fill="#473300" font-family="Inter,sans-serif" font-size="11" font-weight="700">(Wall / Box)</text>
+      </svg>`
+    };
+  }
+  if(/motor|wheel|move|movement|gear|battery/.test(combined)){
+    return {
+      title: 'Diagram: Battery → Controller → Motor → Wheel',
+      caption: 'Electrical energy from the battery powers the motor so the robot’s wheels can spin.',
+      svg: `<svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Motor and wheel diagram">
+        <rect width="560" height="220" rx="14" fill="#f7faff"/>
+        <!-- Battery -->
+        <rect x="28" y="72" width="110" height="76" rx="14" fill="#0c9b70"/>
+        <rect x="138" y="95" width="10" height="30" rx="3" fill="#0c9b70"/>
+        <text x="83" y="108" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="13" font-weight="800">BATTERY</text>
+        <text x="83" y="126" text-anchor="middle" fill="#d9fff2" font-family="Inter,sans-serif" font-size="11" font-weight="700">Electrical Power</text>
+        <!-- Arrow 1 -->
+        <line x1="154" y1="110" x2="205" y2="110" stroke="#4169f5" stroke-width="4"/>
+        <polygon points="205,103 218,110 205,117" fill="#4169f5"/>
+        <!-- Motor -->
+        <rect x="224" y="68" width="130" height="84" rx="16" fill="#4169f5"/>
+        <text x="289" y="106" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="14" font-weight="800">DC MOTOR</text>
+        <text x="289" y="126" text-anchor="middle" fill="#dbe5ff" font-family="Inter,sans-serif" font-size="11" font-weight="700">Spins Shaft</text>
+        <!-- Shaft -->
+        <rect x="354" y="103" width="54" height="14" fill="#66708a"/>
+        <!-- Wheel -->
+        <circle cx="458" cy="110" r="54" fill="#101a3a"/>
+        <circle cx="458" cy="110" r="32" fill="#21c6d7"/>
+        <circle cx="458" cy="110" r="10" fill="#fff"/>
+        <text x="458" y="184" text-anchor="middle" fill="#101a3a" font-family="Inter,sans-serif" font-size="12" font-weight="800">WHEEL MOVES!</text>
+      </svg>`
+    };
+  }
+  if(/code|coding|program|logic|flow|brain|controller/.test(combined)){
+    return {
+      title: 'Diagram: Sense → Think → Act (Robot Coding Loop)',
+      caption: 'Every smart robot repeats three clear steps: Sense, Think, and Act.',
+      svg: `<svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sense Think Act coding diagram">
+        <rect width="560" height="220" rx="14" fill="#f7faff"/>
+        <rect x="28" y="55" width="145" height="105" rx="18" fill="#21c6d7"/>
+        <text x="100" y="98" text-anchor="middle" fill="#101a3a" font-family="Inter,sans-serif" font-size="16" font-weight="900">1. SENSE</text>
+        <text x="100" y="120" text-anchor="middle" fill="#101a3a" font-family="Inter,sans-serif" font-size="11.5" font-weight="700">Sensors check light,</text>
+        <text x="100" y="136" text-anchor="middle" fill="#101a3a" font-family="Inter,sans-serif" font-size="11.5" font-weight="700">sound &amp; distance</text>
+
+        <line x1="178" y1="108" x2="202" y2="108" stroke="#4169f5" stroke-width="4"/>
+        <polygon points="202,101 214,108 202,115" fill="#4169f5"/>
+
+        <rect x="218" y="55" width="145" height="105" rx="18" fill="#4169f5"/>
+        <text x="290" y="98" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="16" font-weight="900">2. THINK</text>
+        <text x="290" y="120" text-anchor="middle" fill="#e5ecff" font-family="Inter,sans-serif" font-size="11.5" font-weight="700">Controller runs</text>
+        <text x="290" y="136" text-anchor="middle" fill="#e5ecff" font-family="Inter,sans-serif" font-size="11.5" font-weight="700">your coding rules</text>
+
+        <line x1="368" y1="108" x2="392" y2="108" stroke="#4169f5" stroke-width="4"/>
+        <polygon points="392,101 404,108 392,115" fill="#4169f5"/>
+
+        <rect x="408" y="55" width="128" height="105" rx="18" fill="#0c9b70"/>
+        <text x="472" y="98" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="16" font-weight="900">3. ACT</text>
+        <text x="472" y="120" text-anchor="middle" fill="#d8fff2" font-family="Inter,sans-serif" font-size="11.5" font-weight="700">Motors turn wheels</text>
+        <text x="472" y="136" text-anchor="middle" fill="#d8fff2" font-family="Inter,sans-serif" font-size="11.5" font-weight="700">or blink LEDs</text>
+      </svg>`
+    };
+  }
+  return {
+    title: 'Picture: Parts of a Friendly Learning Robot',
+    caption: 'Look at the main building blocks: Sensors (eyes), Controller (brain), Battery (power), and Motors (wheels).',
+    svg: `<svg viewBox="0 0 560 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Labeled diagram of a robot">
+      <rect width="560" height="245" rx="14" fill="#f7faff"/>
+      <!-- Antenna -->
+      <line x1="280" y1="22" x2="280" y2="45" stroke="#4169f5" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="280" cy="18" r="8" fill="#21c6d7"/>
+      <!-- Head -->
+      <rect x="225" y="45" width="110" height="54" rx="16" fill="#4169f5"/>
+      <circle cx="257" cy="72" r="11" fill="#fff"/><circle cx="257" cy="72" r="5" fill="#101a3a"/>
+      <circle cx="303" cy="72" r="11" fill="#fff"/><circle cx="303" cy="72" r="5" fill="#101a3a"/>
+      <!-- Body -->
+      <rect x="205" y="106" width="150" height="86" rx="18" fill="#18244d"/>
+      <rect x="232" y="122" width="96" height="32" rx="8" fill="#21c6d7"/>
+      <text x="280" y="142" text-anchor="middle" fill="#101a3a" font-family="Inter,sans-serif" font-size="11.5" font-weight="900">CONTROLLER</text>
+      <rect x="242" y="161" width="76" height="20" rx="6" fill="#0c9b70"/>
+      <text x="280" y="175" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="10.5" font-weight="800">BATTERY</text>
+      <!-- Wheels -->
+      <rect x="186" y="160" width="16" height="44" rx="7" fill="#4169f5"/>
+      <rect x="358" y="160" width="16" height="44" rx="7" fill="#4169f5"/>
+      <!-- Callout Labels -->
+      <line x1="150" y1="72" x2="220" y2="72" stroke="#0b7f96" stroke-width="2.5"/>
+      <rect x="22" y="54" width="128" height="34" rx="10" fill="#e6f9ff"/>
+      <text x="86" y="75" text-anchor="middle" fill="#0b7f96" font-family="Inter,sans-serif" font-size="12" font-weight="800">👀 Distance Sensors</text>
+
+      <line x1="360" y1="138" x2="412" y2="112" stroke="#4169f5" stroke-width="2.5"/>
+      <rect x="412" y="94" width="126" height="34" rx="10" fill="#eaf0ff"/>
+      <text x="475" y="115" text-anchor="middle" fill="#4169f5" font-family="Inter,sans-serif" font-size="12" font-weight="800">🧠 Robot Brain</text>
+
+      <line x1="376" y1="184" x2="412" y2="184" stroke="#0c9b70" stroke-width="2.5"/>
+      <rect x="412" y="166" width="126" height="34" rx="10" fill="#e6fff6"/>
+      <text x="475" y="187" text-anchor="middle" fill="#087d5b" font-family="Inter,sans-serif" font-size="12" font-weight="800">⚙️ Motors &amp; Wheels</text>
+    </svg>`
+  };
+}
+
+/* Relevant robotics video matching the student's question */
+function getTeacherVideo(q, topic){
+  const combined = (q + ' ' + topic).toLowerCase();
+  if(/build|program|motor|wheel|project|make/.test(combined)){
+    return {
+      id: 'cgNnDT_JrX8',
+      title: 'Video Lesson: Build and Program a Robot',
+      desc: 'Watch how motors, wheels, and distance sensors come together in a beginner robot build.'
+    };
+  }
+  if(/humanoid|advanced|servo|class 6|class 7|class 8|class 9|class 10/.test(combined)){
+    return {
+      id: 'jlQJ6xgF2_Y',
+      title: 'Video Lesson: Students Build a Humanoid Robot',
+      desc: 'See how servo motors and a microcontroller let a humanoid robot move.'
+    };
+  }
+  return {
+    id: 'EFl1nVUDT2g',
+    title: 'Video Lesson: How Do Robots Work? (Sense, Think & Act)',
+    desc: 'Watch this beginner video showing how robots use sensors, controllers, and motors.'
+  };
+}
+
+function askQuestion(){
+  const raw = document.getElementById('question').value.trim();
+  const q = raw.toLowerCase();
+  const topic = document.getElementById('topic').value;
+  const teacherName = document.getElementById('teacher').value.split(' – ')[0];
+  const answerBox = document.getElementById('answerOutput');
+
+  if(!raw){
+    answerBox.innerHTML = '<strong>'+escapeHtml(teacherName)+':</strong> Please type your question first! You can ask things like <em>“Show me a picture of a robot”</em>, <em>“Show a robotics video”</em>, or <em>“How does a sensor work?”</em>';
+    return;
+  }
+
+  const wantsVideo = /\b(video|videos|watch|tutorial|clip|youtube|movie|animation)\b/.test(q);
+  const wantsPicture = /\b(picture|pictures|pic|pics|image|images|photo|diagram|draw|drawing|illustrate|illustration|visual|sketch)\b/.test(q);
+
+  let a = '';
+  if(/sensor|detect|notice|distance|light sensor|touch sensor/.test(q)){
+    a = 'A sensor is like a robot’s sense. It collects information from the world. For example, a distance sensor can notice an object nearby, and a light sensor can measure brightness.';
+  } else if(/motor|move|movement|wheel|turn|arm/.test(q)){
+    a = 'A motor changes electrical energy into movement. Robots use motors to turn wheels, move arms, and operate tools when the controller sends a command.';
+  } else if(/code|coding|program|instruction|algorithm/.test(q)){
+    a = 'Coding means writing clear step-by-step instructions for a robot: Sense what is around, Think using your rules, and Act with motors or lights.';
+  } else if(/robot|what is|machine/.test(q)){
+    a = 'A robot is a smart machine that can sense, think, and act! It uses sensors to gather clues, a controller as its brain, and motors to move.';
+  } else if(/battery|power|electric/.test(q)){
+    a = 'A battery gives electrical energy to the robot’s controller, sensors, and motors so everything can run smoothly.';
+  } else if(/brain|controller|microcontroller/.test(q)){
+    a = 'The controller is the robot’s brain. It reads sensor signals, follows your code, and tells the motors what to do.';
+  } else if(/build|make|project|simple robot/.test(q)){
+    a = 'A great beginner robot uses a small controller, a battery pack, two DC motors with wheels, and a distance sensor to avoid obstacles.';
+  } else if(wantsPicture){
+    a = 'Sure! Here is a clear picture diagram for you. Look at the labeled parts to see how everything connects together.';
+  } else if(wantsVideo){
+    a = 'Here is a robotics video lesson right here in our classroom! Press play to watch and learn step by step.';
+  } else if(/hello|hi|hey|good morning|good afternoon/.test(q)){
+    a = 'Hello, young inventor! I am '+teacherName+', and I am excited to help. Ask me any robotics question—or ask me to show a picture or video!';
+  } else {
+    a = 'Great curiosity! Remember that robots work in three steps: Sensors collect information, the Controller makes decisions, and Motors create movement. Ask me to “show a robot picture” or “show a video” anytime!';
+  }
+
+  let html = '<strong>'+escapeHtml(teacherName)+' (Teacher guide):</strong> ' + escapeHtml(a);
+
+  if(wantsPicture){
+    const diag = getTeacherDiagram(q, topic);
+    html += `
+      <div class="teacherMediaCard">
+        <div class="teacherMediaHeader">
+          <strong style="color:var(--navy);font-size:15px;">${escapeHtml(diag.title)}</strong>
+          <span class="mediaBadge">🖼️ TEACHER DIAGRAM</span>
+        </div>
+        <div class="teacherSvgBox">${diag.svg}</div>
+        <div class="mediaCaption">
+          <span>${escapeHtml(diag.caption)}</span>
+          <button type="button" class="chipBtn" onclick="quickAsk('Show me a robotics video')">🎬 Watch a video instead</button>
+        </div>
+      </div>`;
+  }
+
+  if(wantsVideo){
+    const vid = getTeacherVideo(q, topic);
+    html += `
+      <div class="teacherMediaCard">
+        <div class="teacherMediaHeader">
+          <strong style="color:var(--navy);font-size:15px;">${escapeHtml(vid.title)}</strong>
+          <span class="mediaBadge">🎬 CLASSROOM VIDEO</span>
+        </div>
+        <div class="teacherVideoBox">
+          <iframe src="https://www.youtube-nocookie.com/embed/${vid.id}" title="${escapeHtml(vid.title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="mediaCaption">
+          <span>${escapeHtml(vid.desc)}</span>
+          <a href="#videos" class="chipBtn" style="text-decoration:none;">See all videos ↓</a>
+        </div>
+      </div>`;
+  }
+
+  answerBox.innerHTML = html;
+}
+
+function checkQuiz(){
+  let score=0;
+  [['q1','a'],['q2','b'],['q3','a']].forEach(([n,v])=>{
+    const x=document.querySelector(`input[name="${n}"]:checked`);
+    if(x&&x.value===v)score++;
+  });
+  document.getElementById('quizResult').innerHTML=`<strong>You scored ${score} out of 3!</strong> `+(score===3?'Excellent work! 🎉':'Keep practising — you can do it!');
+}
+
+/* Rate Us & Student Comments Logic */
+let selectedStars = 5;
+let ratingTotalScore = 235; // 48 ratings averaging ~4.9
+let ratingCount = 48;
+
+const ratingLabels = {
+  1: '1 / 5 — Needs Improvement 🛠️',
+  2: '2 / 5 — Okay, Keep Building 🔧',
+  3: '3 / 5 — Good Learning! 👍',
+  4: '4 / 5 — Really Helpful & Fun! 🌟',
+  5: '5 / 5 — Super Awesome! 🚀'
+};
+
+function updateStarUI(count){
+  const stars = document.querySelectorAll('#starSelector .starBtn');
+  stars.forEach(btn => {
+    const val = Number(btn.dataset.val);
+    btn.classList.toggle('active', val <= count);
+  });
+  document.getElementById('ratingLabel').textContent = ratingLabels[count] || '';
+}
+
+document.querySelectorAll('#starSelector .starBtn').forEach(btn => {
+  btn.addEventListener('mouseenter', () => updateStarUI(Number(btn.dataset.val)));
+  btn.addEventListener('mouseleave', () => updateStarUI(selectedStars));
+  btn.addEventListener('click', () => {
+    selectedStars = Number(btn.dataset.val);
+    updateStarUI(selectedStars);
+  });
+});
+
+function submitRating(){
+  ratingTotalScore += selectedStars;
+  ratingCount += 1;
+  const avg = (ratingTotalScore / ratingCount).toFixed(1);
+  document.getElementById('avgRatingDisplay').textContent = avg;
+  document.getElementById('ratingCountDisplay').textContent = `Based on ${ratingCount} student ratings`;
+  document.getElementById('rateOutput').innerHTML = `<span class="success">Thank you for rating us ${selectedStars} ★!</span> Your feedback helps make MAHESH Robotics Academy even better.`;
+  try {
+    localStorage.setItem('mahesh_rating_stats', JSON.stringify({total: ratingTotalScore, count: ratingCount}));
+  } catch(e){}
+}
+
+const defaultComments = [
+  {
+    name: 'Ananya Verma',
+    cls: 'Class 6',
+    stars: 5,
+    text: 'I asked Nova to show me a picture of a robot and a sensor diagram, and it explained everything so easily! Best free robotics site.',
+    date: '2 days ago'
+  },
+  {
+    name: 'Rohan Kulkarni',
+    cls: 'Class 8',
+    stars: 5,
+    text: 'The Sense → Think → Act lesson and the embedded robot-building videos helped me make my first school science project!',
+    date: '5 days ago'
+  }
+];
+
+function loadComments(){
+  try {
+    const savedStats = JSON.parse(localStorage.getItem('mahesh_rating_stats'));
+    if(savedStats && savedStats.count){
+      ratingTotalScore = savedStats.total;
+      ratingCount = savedStats.count;
+      document.getElementById('avgRatingDisplay').textContent = (ratingTotalScore / ratingCount).toFixed(1);
+      document.getElementById('ratingCountDisplay').textContent = `Based on ${ratingCount} student ratings`;
+    }
+    const saved = JSON.parse(localStorage.getItem('mahesh_comments'));
+    if(Array.isArray(saved) && saved.length) return saved;
+  } catch(e){}
+  return defaultComments;
+}
+
+function renderComments(){
+  const list = document.getElementById('commentList');
+  const comments = loadComments();
+  list.innerHTML = comments.map(c => {
+    const starsStr = '★'.repeat(c.stars || 5) + '☆'.repeat(5 - (c.stars || 5));
+    return `
+      <div class="commentItem">
+        <div class="commentTop">
+          <div>
+            <span class="commentAuthor">${escapeHtml(c.name)}</span>
+            ${c.cls ? `<span class="commentClass">${escapeHtml(c.cls)}</span>` : ''}
+          </div>
+          <span class="commentStars" aria-label="${c.stars} out of 5 stars">${starsStr}</span>
+        </div>
+        <p class="commentText">${escapeHtml(c.text)}</p>
+        <div class="commentDate">${escapeHtml(c.date || 'Just now')}</div>
+      </div>
+    `;
+  }).join('');
+}
+
+function postComment(e){
+  e.preventDefault();
+  const nameEl = document.getElementById('commentName');
+  const clsEl = document.getElementById('commentClass');
+  const textEl = document.getElementById('commentText');
+  const name = nameEl.value.trim();
+  const text = textEl.value.trim();
+  if(!name || !text) return;
+
+  const comments = loadComments();
+  comments.unshift({
+    name,
+    cls: clsEl.value,
+    stars: selectedStars,
+    text,
+    date: 'Just now'
+  });
+
+  try {
+    localStorage.setItem('mahesh_comments', JSON.stringify(comments));
+  } catch(err){}
+
+  nameEl.value = '';
+  textEl.value = '';
+  document.getElementById('commentStatus').innerHTML = '<span class="success">Comment posted!</span> Thank you for sharing your thoughts.';
+  renderComments();
+}
+
+function escapeHtml(s){
+  return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+renderComments();
+</script></body></html>
